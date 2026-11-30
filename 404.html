@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ไม่พบหน้าที่ต้องการ — NCPD 2027</title>
+  <meta name="robots" content="noindex">
+
+  <!--
+    ⚠️ บรรทัด <base> ด้านล่าง: บอกเว็บว่าไฟล์ทั้งหมดอยู่ที่ไหน
+    - ตอนอยู่บน GitHub Pages ใช้   /ncpd2027/
+    - ตอนย้ายไป ncpd2027.kku.ac.th เปลี่ยนเป็น   /
+  -->
+  <base href="/ncpd2027/">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Kanit:wght@500;600&family=IBM+Plex+Sans+Thai:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <link rel="icon" href="favicon.ico" sizes="any">
+  <link rel="icon" href="favicon-32.png" type="image/png">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/a11y.js"></script>
+</head>
+<body>
+
+  <a class="skip-link" href="#main">ข้ามไปยังเนื้อหาหลัก</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand" aria-label="NCPD 2027 หน้าหลัก">
+        <img src="images/logo-ncpd.png" alt="โลโก้ NCPD">
+        <img src="images/logo-msdhs.png" alt="โลโก้กระทรวงการพัฒนาสังคมและความมั่นคงของมนุษย์">
+        <img src="images/logo-kku.png" alt="โลโก้มหาวิทยาลัยขอนแก่น">
+      </a>
+
+      <button class="menu-toggle" aria-expanded="false" aria-controls="main-nav">
+        <span class="menu-icon" aria-hidden="true"></span>
+        <span class="sr-only">เปิดเมนู</span>
+      </button>
+
+      <nav id="main-nav" class="main-nav" aria-label="เมนูหลัก">
+        <ul>
+          <li><a href="index.html">หน้าหลัก</a></li>
+          <li><a href="schedule.html">กำหนดการ</a></li>
+          <li><a href="news.html">ข่าวสาร</a></li>
+          <li><a href="schedule.html#forms">แบบฟอร์ม</a></li>
+          <li><a href="#" class="nav-cta" data-link="register">ลงทะเบียน</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="notfound" aria-labelledby="nf-title">
+      <div class="container notfound-inner">
+        <p class="notfound-code" aria-hidden="true">4<span class="notfound-zero"></span>4</p>
+        <h1 id="nf-title">ไม่พบหน้าที่คุณต้องการ</h1>
+        <p class="notfound-text">
+          หน้านี้อาจถูกย้าย ลบ หรือลิงก์อาจพิมพ์ไม่ถูกต้อง
+          ลองกลับไปที่หน้าหลัก หรือเลือกเมนูที่ต้องการด้านล่างนี้
+        </p>
+        <div class="notfound-actions">
+          <a href="index.html" class="btn btn-pink">กลับหน้าหลัก</a>
+        </div>
+        <nav class="notfound-links" aria-label="ลิงก์แนะนำ">
+          <a href="schedule.html">กำหนดการ</a>
+          <a href="news.html">ข่าวสาร</a>
+          <a href="schedule.html#forms">แบบฟอร์ม</a>
+        </nav>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© 2570 โครงการสัมมนาวิชาการระดับชาติด้านคนพิการ ครั้งที่ 19 · มหาวิทยาลัยขอนแก่น</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
