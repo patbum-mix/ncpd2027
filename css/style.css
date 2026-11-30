@@ -717,3 +717,36 @@ html.hc .tl-item.is-next { outline-color: #ffe14d !important; }
 /* รองรับตัวอักษรขนาดใหญ่ (ก+) โดยไม่ล้นจอ */
 .contact-list dd, .news-title, .article-title, .tl-title { overflow-wrap: anywhere; }
 .cd-box { width: auto; min-width: clamp(70px, 14vw, 140px); padding-inline: 10px; }
+
+/* =========================================================
+   หน้า 404 (ไม่พบหน้าที่ต้องการ)
+   ========================================================= */
+.notfound {
+  min-height: calc(100vh - 180px); display: grid; place-items: center; text-align: center; padding: 72px 0;
+  background:
+    radial-gradient(circle at 15% 20%, rgba(224, 71, 158, .14), transparent 40%),
+    radial-gradient(circle at 85% 80%, rgba(168, 50, 45, .12), transparent 45%),
+    var(--pink-pale);
+}
+.notfound-inner { max-width: 640px; }
+.notfound-code {
+  margin: 0; display: flex; justify-content: center; align-items: center; gap: .08em;
+  font-family: var(--font-head); font-weight: 600; font-size: clamp(6rem, 22vw, 11rem); line-height: 1;
+  background: linear-gradient(135deg, var(--pink), var(--brown)); -webkit-background-clip: text; background-clip: text; color: transparent;
+}
+.notfound-zero {
+  display: inline-block; width: .72em; height: .72em; border-radius: 50%;
+  background: url("../images/ncpd-icon.png") center / 56% no-repeat, var(--white);
+  box-shadow: 0 10px 30px rgba(184, 50, 122, .25), inset 0 0 0 .06em var(--pink);
+}
+.notfound h1 { color: var(--brown); font-size: clamp(1.6rem, 4vw, 2.3rem); margin: 18px 0 8px; }
+.notfound-text { color: var(--text-muted); margin: 0 auto 28px; }
+.notfound-actions { margin-bottom: 26px; }
+.notfound-links { display: flex; justify-content: center; flex-wrap: wrap; gap: 10px; }
+.notfound-links a {
+  padding: 8px 18px; border-radius: 999px; background: var(--white); color: var(--brown);
+  text-decoration: none; font-weight: 500; border: 1px solid rgba(184, 50, 122, .25);
+}
+.notfound-links a:hover { background: var(--pink-dark); color: var(--white); }
+html.hc .notfound-code { color: #fff !important; background: none !important; -webkit-background-clip: border-box; }
+html.hc .notfound-zero { background: #fff url("../images/ncpd-icon.png") center / 56% no-repeat !important; }
